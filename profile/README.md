@@ -33,10 +33,11 @@ Questions and gaps in the specification are welcome as issues on
 
 ## How it's made
 
-MSFP is designed by its maintainer, who makes the architecture, security
-and protocol decisions, and written with Claude (Anthropic's AI); Claude's
-commits carry a `Co-Authored-By: Claude` trailer. It hasn't had an
-independent security review yet.
+MSFP's maintainer defines its design, security model and rules, and retains
+authority over design decisions. Claude (Anthropic's AI) writes most of the
+specification and code within those rules. Claude's commits carry a
+`Co-Authored-By: Claude` trailer. It hasn't had an independent security
+review yet.
 
 The specification is under CC BY 4.0, the test vectors under CC0.
 Implementing the protocol needs no permission.
