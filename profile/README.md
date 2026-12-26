@@ -15,7 +15,7 @@ pair with any other that does, whatever it is written in.
 - [msfp-spec](https://github.com/oshsp/msfp-spec): the specification
   (version 0, a draft until version 1), test vectors and a conformance
   suite.
-- [msfp-media](https://github.com/oshsp/msfp-media): MSFP Media,
+- [omlp](https://github.com/oshsp/omlp): OMLP,
   the language for media that MSFP carries between servers and a
   product's API can carry between its players and its server.
 - [msfp-go](https://github.com/oshsp/msfp-go): the engine for Go.
