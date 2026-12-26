@@ -12,14 +12,14 @@ pair with any other that does, whatever it is written in.
 
 ## Here
 
-- [msfp-spec](https://github.com/msfp-io/msfp-spec): the specification
+- [msfp-spec](https://github.com/oshsp/msfp-spec): the specification
   (version 0, a draft until version 1), test vectors and a conformance
   suite.
-- [msfp-media](https://github.com/msfp-io/msfp-media): MSFP Media,
+- [msfp-media](https://github.com/oshsp/msfp-media): MSFP Media,
   the language for media that MSFP carries between servers and a
   product's API can carry between its players and its server.
-- [msfp-go](https://github.com/msfp-io/msfp-go): the engine for Go.
-- [msfp-dotnet](https://github.com/msfp-io/msfp-dotnet): the engine for
+- [msfp-go](https://github.com/oshsp/msfp-go): the engine for Go.
+- [msfp-dotnet](https://github.com/oshsp/msfp-dotnet): the engine for
   .NET (NuGet: Msfp.Engine, Msfp.Protocol and Msfp.Describe).
 
 ## Implementations
@@ -29,7 +29,7 @@ pair with any other that does, whatever it is written in.
   a Jellyfin plugin (C#)
 
 Questions and gaps in the specification are welcome as issues on
-[msfp-spec](https://github.com/msfp-io/msfp-spec/issues).
+[msfp-spec](https://github.com/oshsp/msfp-spec/issues).
 
 ## How it's made
 
